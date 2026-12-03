@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.tar
+.DS_Store
+audit_reports/
