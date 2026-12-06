@@ -19,3 +19,13 @@ lab06
 ├── db/init.sql
 └── audit.sh
 ```
+
+## Обвязка
+
+В корне: `LICENSE` (MIT, 2026, Крутов Алексей), `NOTICE`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`.
+
+## Проверка
+
+```bash
+docker compose config
+```
